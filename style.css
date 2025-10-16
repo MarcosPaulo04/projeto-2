@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+nav{
+    background-color: darkorange;
+    display: flex;
+    justify-content: center;
+}
+nav ul{
+    display: flex;
+}
+nav ul li{
+    list-style-type: none;
+    padding: 10px;
+    margin: 5px;
+}
+nav a:hover{
+    color: black;
+    margin: 5px;
+}
+.img-conteudo{
+    width: 400px;
+    margin: 0 auto;
+}
